@@ -19,10 +19,6 @@ public class JavaAppGUI02 {
         mf.setVisible(true);
         mf.setResizable(false);
         
-        PictureFrame pf = new PictureFrame("Επιλογέας εικόνων");
-        pf.setVisible(true);
-        pf.setResizable(false);
-        
         
         System.out.println(System.getProperty("user.dir"));
     }
